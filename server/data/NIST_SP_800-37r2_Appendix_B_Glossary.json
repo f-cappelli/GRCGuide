@@ -1,0 +1,982 @@
+{
+    "adequate security": {
+        "Source": "OMB A-130",
+        "Definition": "Security protections commensurate with the risk resulting from the unauthorized access, use, disclosure, disruption, modification, or destruction of information. This includes ensuring that information hosted on behalf of an agency and information systems and applications used by the agency operate effectively and provide appropriate confidentiality, integrity, and availability protections through the application of cost-effective security controls.",
+        "Page": "90"
+    },
+    "agency": {
+        "Source": "OMB A-130",
+        "Definition": "Any executive agency or department, military department, Federal Government corporation, Federal Government-controlled corporation, or other establishment in the Executive Branch of the Federal Government, or any independent regulatory agency.",
+        "Page": "90"
+    },
+    "allocation": {
+        "Source": "",
+        "Definition": "The process an organization employs to assign security or privacy requirements to an information system or its environment of operation; or to assign controls to specific system elements responsible for providing a security or privacy capability (e.g., router, server, remote sensor).",
+        "Page": "90"
+    },
+    "application": {
+        "Source": "",
+        "Definition": "A software program hosted by an information system.",
+        "Page": "90"
+    },
+    "assessment": {
+        "Source": "",
+        "Definition": "See control assessment or risk assessment.",
+        "Page": "90"
+    },
+    "assessment plan": {
+        "Source": "",
+        "Definition": "The objectives for the control assessments and a detailed roadmap of how to conduct such assessments.",
+        "Page": "90"
+    },
+    "assessor": {
+        "Source": "",
+        "Definition": "The individual, group, or organization responsible for conducting a security or privacy assessment.",
+        "Page": "90"
+    },
+    "assignment statement": {
+        "Source": "",
+        "Definition": "A control parameter that allows an organization to assign a specific, organization-defined value to the control or control enhancement (e.g., assigning a list of roles to be notified or a value for the frequency of testing). See organization-defined control parameters and selection statement.",
+        "Page": "90"
+    },
+    "assurance": {
+        "Source": "ISO 15026, Adapted",
+        "Definition": "Grounds for justified confidence that a [security or privacy] claim has been or will be achieved. Note 1: Assurance is typically obtained relative to a set of specific claims. The scope and focus of such claims may vary (e.g., security claims, safety claims) and the claims themselves may be interrelated. Note 2: Assurance is obtained through techniques and methods that generate credible evidence to substantiate claims.",
+        "Page": "91"
+    },
+    "audit log": {
+        "Source": "CNSSI 4009",
+        "Definition": "A chronological record of system activities, including records of system accesses and operations performed in a given period.",
+        "Page": "91"
+    },
+    "audit trail": {
+        "Source": "",
+        "Definition": "A chronological record that reconstructs and examines the sequence of activities surrounding or leading to a specific operation, procedure, or event in a security-relevant transaction from inception to result.",
+        "Page": "91"
+    },
+    "authentication": {
+        "Source": "FIPS 200",
+        "Definition": "Verifying the identity of a user, process, or device, often as a prerequisite to allowing access to resources in a system.",
+        "Page": "91"
+    },
+    "authenticity": {
+        "Source": "",
+        "Definition": "The property of being genuine and being able to be verified and trusted; confidence in the validity of a transmission, a message, or message originator. See authentication.",
+        "Page": "91"
+    },
+    "authorization boundary": {
+        "Source": "OMB A-130",
+        "Definition": "All components of an information system to be authorized for operation by an authorizing official. This excludes separately authorized systems to which the information system is connected.",
+        "Page": "91"
+    },
+    "authorization package": {
+        "Source": "OMB A-130",
+        "Definition": "The essential information that an authorizing official uses to determine whether to authorize the operation of an information system or the provision of a designated set of common controls. At a minimum, the authorization package includes an executive summary, system security plan, privacy plan, security control assessment, privacy control assessment, and any relevant plans of action and milestones.",
+        "Page": "91"
+    },
+    "authorization to operate": {
+        "Source": "OMB A-130",
+        "Definition": "The official management decision given by a senior Federal official or officials to authorize operation of an information system and to explicitly accept the risk to agency operations (including mission, functions, image, or reputation), agency assets, individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of security and privacy controls. Authorization also applies to common controls inherited by agency information systems.",
+        "Page": "91"
+    },
+    "authorization to use": {
+        "Source": "",
+        "Definition": "The official management decision given by an authorizing official to authorize the use of an information system, service, or application based on the information in an existing authorization package generated by another organization, and to explicitly accept the risk to agency operations (including mission, functions, image, or reputation), agency assets, individuals, other organizations, and the Nation based on the implementation of an agreed-upon set of controls in the system, service, or application. Note: An authorization to use typically applies to cloud and shared systems, services, and applications and is employed when an organization (referred to as the customer organization) chooses to accept the information in an existing authorization package generated by another organization (referred to as the provider organization).",
+        "Page": "92"
+    },
+    "authorizing official": {
+        "Source": "OMB A-130",
+        "Definition": "A senior Federal official or executive with the authority to authorize (i.e., assume responsibility for) the operation of an information system or the use of a designated set of common controls at an acceptable level of risk to agency operations (including mission, functions, image, or reputation), agency assets, individuals, other organizations, and the Nation.",
+        "Page": "92"
+    },
+    "authorizing official designated representative": {
+        "Source": "",
+        "Definition": "An organizational official acting on behalf of an authorizing official in carrying out and coordinating the required activities associated with the authorization process.",
+        "Page": "92"
+    },
+    "availability": {
+        "Source": "44 USC 3552",
+        "Definition": "Ensuring timely and reliable access to and use of information.",
+        "Page": "92"
+    },
+    "baseline": {
+        "Source": "",
+        "Definition": "See control baseline.",
+        "Page": "92"
+    },
+    "baseline configuration": {
+        "Source": "SP 800-128, Adapted",
+        "Definition": "A documented set of specifications for a system, or a configuration item within a system, that has been formally reviewed and agreed on at a given point in time, and which can be changed only through change control procedures.",
+        "Page": "92"
+    },
+    "capability": {
+        "Source": "",
+        "Definition": "A combination of mutually reinforcing controls implemented by technical means, physical means, and procedural means. Such controls are typically selected to achieve a common information security or privacy purpose.",
+        "Page": "92"
+    },
+    "capability requirement": {
+        "Source": "",
+        "Definition": "A type of requirement describing the capability that the organization or system must provide to satisfy a stakeholder need. Note: Capability requirements related to information security and privacy are derived from stakeholder protection needs and the corresponding security and privacy requirements.",
+        "Page": "92"
+    },
+    "chain of trust (supply chain)": {
+        "Source": "",
+        "Definition": "A certain level of trust in supply chain interactions such that each participant in the consumer-provider relationship provides adequate protection for its component products, systems, and services.",
+        "Page": "92"
+    },
+    "chief information officer": {
+        "Source": "OMB A-130",
+        "Definition": "The senior official that provides advice and other assistance to the head of the agency and other senior management personnel of the agency to ensure that IT is acquired and information resources are managed for the agency in a manner that achieves the agency's strategic goals and information resources management goals; and is responsible for ensuring agency compliance with, and prompt, efficient, and effective implementation of, the information policies and information resources management responsibilities, including the reduction of information collection burdens on the public.",
+        "Page": "93"
+    },
+    "chief information security officer": {
+        "Source": "",
+        "Definition": "See Senior Agency Information Security Officer.",
+        "Page": "93"
+    },
+    "classified information": {
+        "Source": "",
+        "Definition": "See classified national security information.",
+        "Page": "93"
+    },
+    "classified national security information": {
+        "Source": "CNSSI 4009",
+        "Definition": "Information that has been determined pursuant to Executive Order (E.O.) 13526 or any predecessor order to require protection against unauthorized disclosure and is marked to indicate its classified status when in documentary form.",
+        "Page": "93"
+    },
+    "commodity service": {
+        "Source": "",
+        "Definition": "A system service provided by a commercial service provider to a large and diverse set of consumers. The organization acquiring or receiving the commodity service possesses limited visibility into the management structure and operations of the provider, and while the organization may be able to negotiate service-level agreements, the organization is typically not able to require that the provider implement specific controls.",
+        "Page": "93"
+    },
+    "common control": {
+        "Source": "OMB A-130",
+        "Definition": "A security or privacy control that is inherited by multiple information systems or programs.",
+        "Page": "93"
+    },
+    "common control provider": {
+        "Source": "",
+        "Definition": "An organizational official responsible for the development, implementation, assessment, and monitoring of common controls (i.e., controls inheritable by organizational systems).",
+        "Page": "93"
+    },
+    "common criteria": {
+        "Source": "CNSSI 4009",
+        "Definition": "Governing document that provides a comprehensive, rigorous method for specifying security function and assurance requirements for products and systems.",
+        "Page": "93"
+    },
+    "compensating controls": {
+        "Source": "",
+        "Definition": "The security and privacy controls implemented in lieu of the controls in the baselines described in NIST Special Publication 800-53 that provide equivalent or comparable protection for a system or organization.",
+        "Page": "93"
+    },
+    "component": {
+        "Source": "",
+        "Definition": "See system component.",
+        "Page": "93"
+    },
+    "confidentiality": {
+        "Source": "44 USC 3552",
+        "Definition": "Preserving authorized restrictions on information access and disclosure, including means for protecting personal privacy and proprietary information.",
+        "Page": "93"
+    },
+    "configuration control": {
+        "Source": "CNSSI 4009",
+        "Definition": "Process for controlling modifications to hardware, firmware, software, and documentation to protect the information system against improper modifications before, during, and after system implementation.",
+        "Page": "94"
+    },
+    "configuration item": {
+        "Source": "SP 800-128",
+        "Definition": "An aggregation of system components that is designated for configuration management and treated as a single entity in the configuration management process.",
+        "Page": "94"
+    },
+    "configuration management": {
+        "Source": "SP 800-128",
+        "Definition": "A collection of activities focused on establishing and maintaining the integrity of information technology products and systems, through control of processes for initializing, changing, and monitoring the configurations of those products and systems throughout the system development life cycle.",
+        "Page": "94"
+    },
+    "configuration settings": {
+        "Source": "SP 800-128",
+        "Definition": "The set of parameters that can be changed in hardware, software, or firmware that affect the security posture and/or functionality of the system.",
+        "Page": "94"
+    },
+    "continuous monitoring": {
+        "Source": "",
+        "Definition": "Maintaining ongoing awareness to support organizational risk decisions.",
+        "Page": "94"
+    },
+    "continuous monitoring program": {
+        "Source": "",
+        "Definition": "A program established to collect information in accordance with preestablished metrics, utilizing information readily available in part through implemented security controls. Note: Privacy and security continuous monitoring strategies and programs can be the same or different strategies and programs.",
+        "Page": "94"
+    },
+    "control": {
+        "Source": "",
+        "Definition": "See security control and privacy control.",
+        "Page": "94"
+    },
+    "control assessment": {
+        "Source": "",
+        "Definition": "The testing or evaluation of the controls in an information system or an organization to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security or privacy requirements for the system or the organization.",
+        "Page": "94"
+    },
+    "control assessor": {
+        "Source": "",
+        "Definition": "The individual, group, or organization responsible for conducting a control assessment. See assessor.",
+        "Page": "94"
+    },
+    "control baseline": {
+        "Source": "",
+        "Definition": "The set of controls that are applicable to information or an information system to meet legal, regulatory, or policy requirements, as well as address protection needs for the purpose of managing risk.",
+        "Page": "94"
+    },
+    "control designation": {
+        "Source": "",
+        "Definition": "The process of assigning a control to one of three control types: common, hybrid, or system-specific.",
+        "Page": "94"
+    },
+    "control effectiveness": {
+        "Source": "",
+        "Definition": "A measure of whether a given control is contributing to the reduction of information security or privacy risk.",
+        "Page": "94"
+    },
+    "control enhancement": {
+        "Source": "",
+        "Definition": "Augmentation of a control to build in additional, but related, functionality to the control; increase the strength of the control; or add assurance to the control.",
+        "Page": "94"
+    },
+    "control inheritance": {
+        "Source": "",
+        "Definition": "A situation in which a system or application receives protection from controls (or portions of controls) that are developed, implemented, assessed, authorized, and monitored by entities other than those responsible for the system or application; entities either internal or external to the organization where the system or application resides. See common control.",
+        "Page": "95"
+    },
+    "control parameter": {
+        "Source": "",
+        "Definition": "See organization-defined control parameter.",
+        "Page": "95"
+    },
+    "controlled unclassified information": {
+        "Source": "32 CFR 2002.4",
+        "Definition": "Information that the Government creates or possesses, or that an entity creates or possesses for or on behalf of the Government, that a law, regulation, or Government-wide policy requires or permits an agency to handle using safeguarding or dissemination controls. However, CUI does not include classified information or information a non-executive branch entity possesses and maintains in its own systems that did not come from, or was not created or possessed by or for, an executive branch agency or an entity acting for an agency.",
+        "Page": "95"
+    },
+    "countermeasures": {
+        "Source": "FIPS 200",
+        "Definition": "Actions, devices, procedures, techniques, or other measures that reduce the vulnerability of a system. Synonymous with security controls and safeguards.",
+        "Page": "95"
+    },
+    "cybersecurity": {
+        "Source": "OMB A-130",
+        "Definition": "Prevention of damage to, protection of, and restoration of computers, electronic communications systems, electronic communications services, wire communication, and electronic communication, including information contained therein, to ensure its availability, integrity, authentication, confidentiality, and nonrepudiation.",
+        "Page": "95"
+    },
+    "cybersecurity framework": {
+        "Source": "NIST CSF",
+        "Definition": "A risk-based approach to reducing cybersecurity risk composed of three parts: the Framework Core, the Framework Profile, and the Framework Implementation Tiers.",
+        "Page": "95"
+    },
+    "cybersecurity framework category": {
+        "Source": "NIST CSF",
+        "Definition": "The subdivision of a Function into groups of cybersecurity outcomes, closely tied to programmatic needs and particular activities.",
+        "Page": "95"
+    },
+    "cybersecurity framework core": {
+        "Source": "NIST CSF",
+        "Definition": "A set of cybersecurity activities and references that are common across critical infrastructure sectors and are organized around particular outcomes. The Framework Core comprises four types of elements: Functions, Categories, Subcategories, and Informative References.",
+        "Page": "95"
+    },
+    "cybersecurity framework function": {
+        "Source": "NIST CSF",
+        "Definition": "One of the main components of the Framework. Functions provide the highest level of structure for organizing basic cybersecurity activities into Categories and Subcategories. The five functions are Identify, Protect, Detect, Respond, and Recover.",
+        "Page": "95"
+    },
+    "cybersecurity framework profile": {
+        "Source": "NIST CSF",
+        "Definition": "A representation of the outcomes that a particular system or organization has selected from the Framework Categories and Subcategories.",
+        "Page": "96"
+    },
+    "cybersecurity framework subcategory": {
+        "Source": "NIST CSF",
+        "Definition": "The subdivision of a Category into specific outcomes of technical and/or management activities.",
+        "Page": "96"
+    },
+    "derived requirements": {
+        "Source": "SP 800-160 v1",
+        "Definition": "A requirement that is implied or transformed from a higher-level requirement. Note 1: Implied requirements cannot be assessed since they are not contained in any requirements baseline. The decomposition of requirements throughout the engineering process makes implicit requirements explicit, allowing them to be stated and captured in appropriate baselines and allowing associated assessment criteria to be stated. Note 2: A derived requirement must trace back to at least one higher-level requirement.",
+        "Page": "96"
+    },
+    "detect (CSF function)": {
+        "Source": "NIST CSF",
+        "Definition": "Develop and implement the appropriate activities to identify the occurrence of a cybersecurity event.",
+        "Page": "96"
+    },
+    "developer": {
+        "Source": "",
+        "Definition": "A general term that includes developers or manufacturers of systems, system components, or system services; systems integrators; vendors; and product resellers. Development of systems, components, or services can occur internally within organizations or through external entities.",
+        "Page": "96"
+    },
+    "enterprise": {
+        "Source": "CNSSI 4009",
+        "Definition": "An organization with a defined mission/goal and a defined boundary, using systems to execute that mission, and with responsibility for managing its own risks and performance. An enterprise may consist of all or some of the following business aspects: acquisition, program management, human resources, financial management, security, and systems, information and mission management. See organization.",
+        "Page": "96"
+    },
+    "enterprise architecture": {
+        "Source": "44 USC 3601",
+        "Definition": "A strategic information asset base, which defines the mission; the information necessary to perform the mission; the technologies necessary to perform the mission; and the transitional processes for implementing new technologies in response to changing mission needs; and includes a baseline architecture; a target architecture; and a sequencing plan.",
+        "Page": "96"
+    },
+    "environment of operation": {
+        "Source": "OMB A-130",
+        "Definition": "The physical surroundings in which an information system processes, stores, and transmits information.",
+        "Page": "96"
+    },
+    "event": {
+        "Source": "SP 800-61, Adapted",
+        "Definition": "Any observable occurrence in a network or information system.",
+        "Page": "96"
+    },
+    "executive agency": {
+        "Source": "OMB A-130",
+        "Definition": "An executive department specified in 5 U.S.C. Sec. 101; a military department specified in 5 U.S.C. Sec. 102; an independent establishment as defined in 5 U.S.C. Sec. 104(1); and a wholly owned Government corporation fully subject to the provisions of 31 U.S.C. Chapter 91.",
+        "Page": "96"
+    },
+    "external system (or component)": {
+        "Source": "",
+        "Definition": "A system or system element that is outside of the authorization boundary established by the organization and for which the organization typically has no direct control over the application of required controls or the assessment of control effectiveness.",
+        "Page": "97"
+    },
+    "external system service": {
+        "Source": "",
+        "Definition": "A system service that is implemented outside of the authorization boundary of the organizational system (i.e., a service that is used by, but not a part of, the organizational system) and for which the organization typically has no direct control over the application of required controls or the assessment of control effectiveness.",
+        "Page": "97"
+    },
+    "external system service provider": {
+        "Source": "",
+        "Definition": "A provider of external system services to an organization through a variety of consumer-producer relationships including but not limited to: joint ventures; business partnerships; outsourcing arrangements (i.e., through contracts, interagency agreements, lines of business arrangements); licensing agreements; and/or supply chain exchanges.",
+        "Page": "97"
+    },
+    "external network": {
+        "Source": "",
+        "Definition": "A network not controlled by the organization.",
+        "Page": "97"
+    },
+    "federal agency": {
+        "Source": "",
+        "Definition": "See executive agency.",
+        "Page": "97"
+    },
+    "federal enterprise architecture": {
+        "Source": "OMB FEA",
+        "Definition": "A business-based framework for governmentwide improvement developed by the Office of Management and Budget that is intended to facilitate efforts to transform the federal government to one that is citizen-centered, results-oriented, and market-based.",
+        "Page": "97"
+    },
+    "federal information system": {
+        "Source": "40 USC 11331",
+        "Definition": "An information system used or operated by an executive agency, by a contractor of an executive agency, or by another organization on behalf of an executive agency.",
+        "Page": "97"
+    },
+    "firmware": {
+        "Source": "CNSSI 4009",
+        "Definition": "Computer programs and data stored in hardware - typically in read-only memory (ROM) or programmable read-only memory (PROM) - such that the programs and data cannot be dynamically written or modified during execution of the programs. See hardware and software.",
+        "Page": "97"
+    },
+    "hardware": {
+        "Source": "CNSSI 4009",
+        "Definition": "The material physical components of a system. See software and firmware.",
+        "Page": "97"
+    },
+    "high-impact system": {
+        "Source": "FIPS 200",
+        "Definition": "A system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of high.",
+        "Page": "97"
+    },
+    "hybrid control": {
+        "Source": "OMB A-130",
+        "Definition": "A security or privacy control that is implemented for an information system in part as a common control and in part as a system-specific control. See common control and system-specific control.",
+        "Page": "97"
+    },
+    "identify (CSF function)": {
+        "Source": "NIST CSF",
+        "Definition": "Develop and implement the appropriate activities to identify the occurrence of a cybersecurity event.",
+        "Page": "97"
+    },
+    "impact": {
+        "Source": "",
+        "Definition": "With respect to security, the effect on organizational operations, organizational assets, individuals, other organizations, or the Nation (including the national security interests of the United States) of a loss of confidentiality, integrity, or availability of information or a system. With respect to privacy, the adverse effects that individuals could experience when an information system processes their PII.",
+        "Page": "98"
+    },
+    "impact level": {
+        "Source": "",
+        "Definition": "See impact value.",
+        "Page": "98"
+    },
+    "impact value": {
+        "Source": "FIPS 199",
+        "Definition": "The assessed worst-case potential impact that could result from a compromise of the confidentiality, integrity, or availability of information expressed as a value of low, moderate or high.",
+        "Page": "98"
+    },
+    "incident": {
+        "Source": "44 USC 3552",
+        "Definition": "An occurrence that actually or imminently jeopardizes, without lawful authority, the confidentiality, integrity, or availability of information or an information system; or constitutes a violation or imminent threat of violation of law, security policies, security procedures, or acceptable use policies.",
+        "Page": "98"
+    },
+    "independent verification and validation": {
+        "Source": "CNSSI 4009",
+        "Definition": "A comprehensive review, analysis, and testing, (software and/or hardware) performed by an objective third party to confirm (i.e., verify) that the requirements are correctly defined, and to confirm (i.e., validate) that the system correctly implements the required functionality and security requirements.",
+        "Page": "98"
+    },
+    "industrial control system": {
+        "Source": "SP 800-82",
+        "Definition": "General term that encompasses several types of control systems, including supervisory control and data acquisition (SCADA) systems, distributed control systems (DCS), and other control system configurations such as programmable logic controllers (PLC) often found in the industrial sectors and critical infrastructures. An ICS consists of combinations of control components (e.g., electrical, mechanical, hydraulic, pneumatic) that act together to achieve an industrial objective (e.g., manufacturing, transportation of matter or energy).",
+        "Page": "98"
+    },
+    "information": {
+        "Source": "OMB A-130",
+        "Definition": "Any communication or representation of knowledge such as facts, data, or opinions in any medium or form, including textual, numerical, graphic, cartographic, narrative, electronic, or audiovisual forms.",
+        "Page": "98"
+    },
+    "information life cycle": {
+        "Source": "OMB A-130",
+        "Definition": "The stages through which information passes, typically characterized as creation or collection, processing, dissemination, use, storage, and disposition, to include destruction and deletion.",
+        "Page": "98"
+    },
+    "information owner": {
+        "Source": "",
+        "Definition": "Official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.",
+        "Page": "98"
+    },
+    "information resources": {
+        "Source": "44 USC 3502",
+        "Definition": "Information and related resources, such as personnel, equipment, funds, and information technology.",
+        "Page": "98"
+    },
+    "information security": {
+        "Source": "44 USC 3552",
+        "Definition": "The protection of information and systems from unauthorized access, use, disclosure, disruption, modification, or destruction in order to provide confidentiality, integrity, and availability.",
+        "Page": "99"
+    },
+    "information security architecture": {
+        "Source": "OMB A-130",
+        "Definition": "An embedded, integral part of the enterprise architecture that describes the structure and behavior of the enterprise security processes, security systems, personnel and organizational subunits, showing their alignment with the enterprise's mission and strategic plans. See security architecture.",
+        "Page": "99"
+    },
+    "information security program plan": {
+        "Source": "OMB A-130",
+        "Definition": "Formal document that provides an overview of the security requirements for an organization-wide information security program and describes the program management controls and common controls in place or planned for meeting those requirements.",
+        "Page": "99"
+    },
+    "information security risk": {
+        "Source": "SP 800-30",
+        "Definition": "The risk to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation due to the potential for unauthorized access, use, disclosure, disruption, modification, or destruction of information and/or systems.",
+        "Page": "99"
+    },
+    "information steward": {
+        "Source": "",
+        "Definition": "An agency official with statutory or operational authority for specified information and responsibility for establishing the controls for its generation, collection, processing, dissemination, and disposal.",
+        "Page": "99"
+    },
+    "information system": {
+        "Source": "44 USC 3502",
+        "Definition": "A discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information.",
+        "Page": "99"
+    },
+    "information system boundary": {
+        "Source": "",
+        "Definition": "See authorization boundary.",
+        "Page": "99"
+    },
+    "information system security officer": {
+        "Source": "CNSSI 4009",
+        "Definition": "Individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program.",
+        "Page": "99"
+    },
+    "information system security plan": {
+        "Source": "OMB A-130",
+        "Definition": "A formal document that provides an overview of the security requirements for an information system and describes the security controls in place or planned for meeting those requirements.",
+        "Page": "99"
+    },
+    "information technology": {
+        "Source": "OMB A-130",
+        "Definition": "Any services, equipment, or interconnected system(s) or subsystem(s) of equipment, that are used in the automatic acquisition, storage, analysis, evaluation, manipulation, management, movement, control, display, switching, interchange, transmission, or reception of data or information by the agency. For purposes of this definition, such services or equipment if used by the agency directly or is used by a contractor under a contract with the agency that requires its use; or to a significant extent, its use in the performance of a service or the furnishing of a product. Information technology includes computers, ancillary equipment (including imaging peripherals, input, output, and storage devices necessary for security and surveillance), peripheral equipment designed to be controlled by the central processing unit of a computer, software, firmware and similar procedures, services (including cloud computing and help-desk services or other professional services which support any point of the life cycle of the equipment or service), and related resources. Information technology does not include any equipment that is acquired by a contractor incidental to a contract which does not require its use.",
+        "Page": "100"
+    },
+    "information technology product": {
+        "Source": "",
+        "Definition": "See system component.",
+        "Page": "100"
+    },
+    "information type": {
+        "Source": "FIPS 199",
+        "Definition": "A specific category of information (e.g., privacy, medical, proprietary, financial, investigative, contractor-sensitive, security management) defined by an organization or in some instances, by a specific law, executive order, directive, policy, or regulation.",
+        "Page": "100"
+    },
+    "interface": {
+        "Source": "CNSSI 4009",
+        "Definition": "Common boundary between independent systems or modules where interactions take place.",
+        "Page": "100"
+    },
+    "integrity": {
+        "Source": "44 USC 3552",
+        "Definition": "Guarding against improper information modification or destruction, and includes ensuring information non-repudiation and authenticity.",
+        "Page": "100"
+    },
+    "joint authorization": {
+        "Source": "",
+        "Definition": "Authorization involving multiple authorizing officials.",
+        "Page": "100"
+    },
+    "low-impact system": {
+        "Source": "FIPS 200",
+        "Definition": "A system in which all three security objectives (i.e., confidentiality, integrity, and availability) are assigned a FIPS Publication 199 potential impact value of low.",
+        "Page": "100"
+    },
+    "media": {
+        "Source": "FIPS 200",
+        "Definition": "Physical devices or writing surfaces including, but not limited to, magnetic tapes, optical disks, magnetic disks, Large-Scale Integration memory chips, and printouts (but excluding display media) onto which information is recorded, stored, or printed within a system.",
+        "Page": "100"
+    },
+    "moderate-impact system": {
+        "Source": "FIPS 200",
+        "Definition": "A system in which at least one security objective (i.e., confidentiality, integrity, or availability) is assigned a FIPS Publication 199 potential impact value of moderate and no security objective is assigned a potential impact value of high.",
+        "Page": "101"
+    },
+    "national security system": {
+        "Source": "44 USC 3552",
+        "Definition": "Any system (including any telecommunications system) used or operated by an agency or by a contractor of an agency, or other organization on behalf of an agency-(i) the function, operation, or use of which involves intelligence activities; involves cryptologic activities related to national security; involves command and control of military forces; involves equipment that is an integral part of a weapon or weapons system; or is critical to the direct fulfillment of military or intelligence missions (excluding a system that is to be used for routine administrative and business applications, for example, payroll, finance, logistics, and personnel management applications); or (ii) is protected at all times by procedures established for information that have been specifically authorized under criteria established by an Executive Order or an Act of Congress to be kept classified in the interest of national defense or foreign policy.",
+        "Page": "101"
+    },
+    "network": {
+        "Source": "",
+        "Definition": "A system implemented with a collection of interconnected components. Such components may include routers, hubs, cabling, telecommunications controllers, key distribution centers, and technical control devices.",
+        "Page": "101"
+    },
+    "network access": {
+        "Source": "",
+        "Definition": "Access to a system by a user (or a process acting on behalf of a user) communicating through a network (e.g., a local area network, a wide area network, and Internet).",
+        "Page": "101"
+    },
+    "operational technology": {
+        "Source": "",
+        "Definition": "Programmable systems or devices that interact with the physical environment (or manage devices that interact with the physical environment). These systems/devices detect or cause a direct change through the monitoring and/or control of devices, processes, and events. Examples include industrial control systems, building management systems, fire control systems, and physical access control mechanisms.",
+        "Page": "101"
+    },
+    "operations technology": {
+        "Source": "",
+        "Definition": "See operational technology.",
+        "Page": "101"
+    },
+    "organization": {
+        "Source": "FIPS 200, Adapted",
+        "Definition": "An entity of any size, complexity, or positioning within an organizational structure (e.g., federal agencies, private enterprises, academic institutions, state, local, or tribal governments, or as appropriate, any of their operational elements).",
+        "Page": "101"
+    },
+    "organizationally-tailored control baseline": {
+        "Source": "",
+        "Definition": "A control baseline tailored for a defined notional (type of) information system using overlays and/or system-specific control tailoring, and intended for use in selecting controls for multiple systems within one or more organizations.",
+        "Page": "101"
+    },
+    "organization-defined control parameter": {
+        "Source": "",
+        "Definition": "The variable part of a control or control enhancement that can be instantiated by an organization during the tailoring process by either assigning an organization-defined value or selecting a value from a pre-defined list provided as part of the control or control enhancement.",
+        "Page": "102"
+    },
+    "overlay": {
+        "Source": "OMB A-130",
+        "Definition": "A specification of security or privacy controls, control enhancements, supplemental guidance, and other supporting information employed during the tailoring process, that is intended to complement (and further refine) security control baselines. The overlay specification may be more stringent or less stringent than the original security control baseline specification and can be applied to multiple information systems.",
+        "Page": "102"
+    },
+    "personally identifiable information": {
+        "Source": "OMB A-130",
+        "Definition": "Information that can be used to distinguish or trace an individual's identity, either alone or when combined with other information that is linked or linkable to a specific individual.",
+        "Page": "102"
+    },
+    "plan of action and milestones": {
+        "Source": "",
+        "Definition": "A document that identifies tasks needing to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones.",
+        "Page": "102"
+    },
+    "potential impact": {
+        "Source": "FIPS 199",
+        "Definition": "The loss of confidentiality, integrity, or availability could be expected to have a limited adverse effect (FIPS Publication 199 low); a serious adverse effect (FIPS Publication 199 moderate); or a severe or catastrophic adverse effect (FIPS Publication 199 high) on organizational operations, organizational assets, or individuals.",
+        "Page": "102"
+    },
+    "privacy architect": {
+        "Source": "",
+        "Definition": "Individual, group, or organization responsible for ensuring that the system privacy requirements necessary to protect individuals' privacy are adequately addressed in all aspects of enterprise architecture including reference models, segment and solution architectures, and information systems processing PII.",
+        "Page": "102"
+    },
+    "privacy architecture": {
+        "Source": "",
+        "Definition": "An embedded, integral part of the enterprise architecture that describes the structure and behavior for an enterprise's privacy protection processes, technical measures, personnel and organizational sub-units, showing their alignment with the enterprise's mission and strategic plans.",
+        "Page": "102"
+    },
+    "privacy control": {
+        "Source": "OMB A-130",
+        "Definition": "The administrative, technical, and physical safeguards employed within an agency to ensure compliance with applicable privacy requirements and manage privacy risks. Note: Controls can be selected to achieve multiple objectives; those controls that are selected to achieve both security and privacy objectives require a degree of collaboration between the organization's information security program and privacy program.",
+        "Page": "102"
+    },
+    "privacy control assessment": {
+        "Source": "OMB A-130",
+        "Definition": "The assessment of privacy controls to determine whether the controls are implemented correctly, operating as intended, and sufficient to ensure compliance with applicable privacy requirements and manage privacy risks. A privacy control assessment is both an assessment and a formal document detailing the process and the outcome of the assessment.",
+        "Page": "103"
+    },
+    "privacy control baseline": {
+        "Source": "",
+        "Definition": "A collection of controls specifically assembled or brought together by a group, organization, or community of interest to address the privacy protection needs of individuals.",
+        "Page": "103"
+    },
+    "privacy impact assessment": {
+        "Source": "OMB A-130",
+        "Definition": "An analysis of how information is handled to ensure handling conforms to applicable legal, regulatory, and policy requirements regarding privacy; to determine the risks and effects of creating, collecting, using, processing, storing, maintaining, disseminating, disclosing, and disposing of information in identifiable form in an electronic information system; and to examine and evaluate protections and alternate processes for handling information to mitigate potential privacy concerns. A privacy impact assessment is both an analysis and a formal document detailing the process and the outcome of the analysis.",
+        "Page": "103"
+    },
+    "privacy plan": {
+        "Source": "OMB A-130",
+        "Definition": "A formal document that details the privacy controls selected for an information system or environment of operation that are in place or planned for meeting applicable privacy requirements and managing privacy risks, details how the controls have been implemented, and describes the methodologies and metrics that will be used to assess the controls.",
+        "Page": "103"
+    },
+    "privacy posture": {
+        "Source": "",
+        "Definition": "The privacy posture represents the status of the information systems and information resources (e.g., personnel, equipment, funds, and information technology) within an organization based on information assurance resources (e.g., people, hardware, software, policies, procedures) and the capabilities in place to comply with applicable privacy requirements and manage privacy risks and to react as the situation changes.",
+        "Page": "103"
+    },
+    "privacy program plan": {
+        "Source": "OMB A-130",
+        "Definition": "A formal document that provides an overview of an agency's privacy program, including a description of the structure of the privacy program, the resources dedicated to the privacy program, the role of the Senior Agency Official for Privacy and other privacy officials and staff, the strategic goals and objectives of the privacy program, and the program management controls and common controls in place or planned for meeting applicable privacy requirements and managing privacy risks.",
+        "Page": "103"
+    },
+    "privacy requirement": {
+        "Source": "",
+        "Definition": "A requirement that applies to an information system or an organization that is derived from applicable laws, executive orders, directives, policies, standards, regulations, procedures, and/or mission/business needs with respect to privacy. Note: The term privacy requirement can be used in a variety of contexts from high-level policy activities to low-level implementation activities in system development and engineering disciplines.",
+        "Page": "104"
+    },
+    "privacy information": {
+        "Source": "",
+        "Definition": "Information that describes the privacy posture of an information system or organization.",
+        "Page": "104"
+    },
+    "protect (CSF function)": {
+        "Source": "NIST CSF",
+        "Definition": "Develop and implement the appropriate safeguards to ensure delivery of critical infrastructure services.",
+        "Page": "104"
+    },
+    "provenance": {
+        "Source": "",
+        "Definition": "The chronology of the origin, development, ownership, location, and changes to a system or system component and associated data. It may also include personnel and processes used to interact with or make modifications to the system, component, or associated data.",
+        "Page": "104"
+    },
+    "reciprocity": {
+        "Source": "",
+        "Definition": "Agreement among participating organizations to accept each other's security assessments to reuse system resources and/or to accept each other's assessed security posture to share information.",
+        "Page": "104"
+    },
+    "records": {
+        "Source": "44 USC 3301",
+        "Definition": "All recorded information, regardless of form or characteristics, made or received by a Federal agency under Federal law or in connection with the transaction of public business and preserved or appropriate for preservation by that agency or its legitimate successor as evidence of the organization, functions, policies, decisions, procedures, operations, or other activities of the United States Government or because of the informational value of data in them.",
+        "Page": "104"
+    },
+    "recover (CSF function)": {
+        "Source": "NIST CSF",
+        "Definition": "Develop and implement the appropriate activities to maintain plans for resilience and to restore any capabilities or services that were impaired due to a cybersecurity event.",
+        "Page": "104"
+    },
+    "resilience": {
+        "Source": "CNSSI 4009",
+        "Definition": "The ability to prepare for and adapt to changing conditions and withstand and recover rapidly from disruptions. Resilience includes the ability to withstand and recover from deliberate attacks, accidents, or naturally occurring threats or incidents.",
+        "Page": "104"
+    },
+    "respond (CSF function)": {
+        "Source": "NIST CSF",
+        "Definition": "Develop and implement the appropriate activities to take action regarding a detected cybersecurity event.",
+        "Page": "104"
+    },
+    "risk": {
+        "Source": "OMB A-130",
+        "Definition": "A measure of the extent to which an entity is threatened by a potential circumstance or event, and typically is a function of: (i) the adverse impact, or magnitude of harm, that would arise if the circumstance or event occurs; and (ii) the likelihood of occurrence.",
+        "Page": "104"
+    },
+    "risk assessment": {
+        "Source": "SP 800-30",
+        "Definition": "The process of identifying risks to organizational operations (including mission, functions, image, reputation), organizational assets, individuals, other organizations, and the Nation, resulting from the operation of a system.",
+        "Page": "105"
+    },
+    "risk executive (function)": {
+        "Source": "SP 800-39",
+        "Definition": "An individual or group within an organization, led by the senior accountable official for risk management, that helps to ensure that security risk considerations for individual systems, to include the authorization decisions for those systems, are viewed from an organization-wide perspective with regard to the overall strategic goals and objectives of the organization in carrying out its missions and business functions; and managing risk from individual systems is consistent across the organization, reflects organizational risk tolerance, and is considered along with other organizational risks affecting mission/business success.",
+        "Page": "105"
+    },
+    "risk management": {
+        "Source": "OMB A-130",
+        "Definition": "The program and supporting processes to manage risk to agency operations (including mission, functions, image, reputation), agency assets, individuals, other organizations, and the Nation, and includes: establishing the context for risk-related activities; assessing risk; responding to risk once determined; and monitoring risk over time.",
+        "Page": "105"
+    },
+    "risk mitigation": {
+        "Source": "CNSSI 4009",
+        "Definition": "Prioritizing, evaluating, and implementing the appropriate risk-reducing controls/countermeasures recommended from the risk management process.",
+        "Page": "105"
+    },
+    "risk response": {
+        "Source": "OMB A-130",
+        "Definition": "Accepting, avoiding, mitigating, sharing, or transferring risk to agency operations, agency assets, individuals, other organizations, or the Nation.",
+        "Page": "105"
+    },
+    "sanitization": {
+        "Source": "SP 800-88",
+        "Definition": "A process to render access to target data on the media infeasible for a given level of effort. Clear, purge, and destroy are actions that can be taken to sanitize media.",
+        "Page": "105"
+    },
+    "scoping considerations": {
+        "Source": "",
+        "Definition": "A part of tailoring guidance providing organizations with specific considerations on the applicability and implementation of controls in the control baselines. Considerations include policy/regulatory, technology, physical infrastructure, system element allocation, operational/environmental, public access, scalability, common control, and security objective.",
+        "Page": "105"
+    },
+    "security": {
+        "Source": "CNSSI 4009",
+        "Definition": "A condition that results from the establishment and maintenance of protective measures that enable an organization to perform its mission or critical functions despite risks posed by threats to its use of systems. Protective measures may involve a combination of deterrence, avoidance, prevention, detection, recovery, and correction that should form part of the organization's risk management approach.",
+        "Page": "105"
+    },
+    "security architect": {
+        "Source": "",
+        "Definition": "Individual, group, or organization responsible for ensuring that the information security requirements necessary to protect the organization's core missions and business processes are adequately addressed in all aspects of enterprise architecture including reference models, segment and solution architectures, and the resulting information systems supporting those missions and business processes.",
+        "Page": "106"
+    },
+    "security architecture": {
+        "Source": "SP 800-160 v1",
+        "Definition": "A set of physical and logical security-relevant representations (i.e., views) of system architecture that conveys information about how the system is partitioned into security domains and makes use of security-relevant elements to enforce security policies within and between security domains based on how data and information must be protected. Note: The security architecture reflects security domains, the placement of security-relevant elements within the security domains, the interconnections and trust relationships between the security-relevant elements, and the behavior and interactions between the security-relevant elements. The security architecture, similar to the system architecture, may be expressed at different levels of abstraction and with different scopes.",
+        "Page": "106"
+    },
+    "security categorization": {
+        "Source": "",
+        "Definition": "The process of determining the security category for information or a system. Security categorization methodologies are described in CNSS Instruction 1253 for national security systems and in FIPS Publication 199 for other than national security systems. See security category.",
+        "Page": "107"
+    },
+    "security category": {
+        "Source": "OMB A-130",
+        "Definition": "The characterization of information or an information system based on an assessment of the potential impact that a loss of confidentiality, integrity, or availability of such information or information system would have on agency operations, agency assets, individuals, other organizations, and the Nation.",
+        "Page": "107"
+    },
+    "security control": {
+        "Source": "OMB A-130",
+        "Definition": "The safeguards or countermeasures prescribed for an information system or an organization to protect the confidentiality, integrity, and availability of the system and its information.",
+        "Page": "107"
+    },
+    "security control assessment": {
+        "Source": "OMB A-130",
+        "Definition": "The testing or evaluation of security controls to determine the extent to which the controls are implemented correctly, operating as intended, and producing the desired outcome with respect to meeting the security requirements for an information system or organization.",
+        "Page": "107"
+    },
+    "security control baseline": {
+        "Source": "OMB A-130",
+        "Definition": "The set of minimum security controls defined for a low-impact, moderate-impact, or high-impact information system. See also control baseline.",
+        "Page": "108"
+    },
+    "security objective": {
+        "Source": "FIPS 199",
+        "Definition": "Confidentiality, integrity, or availability.",
+        "Page": "108"
+    },
+    "security plan": {
+        "Source": "",
+        "Definition": "See information system security plan.",
+        "Page": "108"
+    },
+    "security posture": {
+        "Source": "CNSSI 4009",
+        "Definition": "The security status of an enterprise's networks, information, and systems based on information assurance resources (e.g., people, hardware, software, policies) and capabilities in place to manage the defense of the enterprise and to react as the situation changes. Synonymous with security status.",
+        "Page": "108"
+    },
+    "security requirement": {
+        "Source": "FIPS 200, Adapted",
+        "Definition": "A requirement levied on an information system or an organization that is derived from applicable laws, executive orders, directives, policies, standards, instructions, regulations, procedures, and/or mission/business needs to ensure the confidentiality, integrity, and availability of information that is being processed, stored, or transmitted. Note: Security requirements can be used in a variety of contexts from high-level policy activities to low-level implementation activities in system development and engineering disciplines.",
+        "Page": "108"
+    },
+    "security information": {
+        "Source": "",
+        "Definition": "Information within the system that can potentially impact the operation of security functions or the provision of security services in a manner that could result in failure to enforce the system security policy or maintain isolation of code and data.",
+        "Page": "108"
+    },
+    "selection statement": {
+        "Source": "",
+        "Definition": "A control parameter that allows an organization to select a value from a list of pre-defined values provided as part of the control or control enhancement (e.g., selecting to either restrict an action or prohibit an action). See assignment statement and organization-defined control parameter.",
+        "Page": "108"
+    },
+    "senior agency information security officer": {
+        "Source": "44 USC 3544",
+        "Definition": "Official responsible for carrying out the Chief Information Officer responsibilities under FISMA and serving as the Chief Information Officer's primary liaison to the agency's authorizing officials, information system owners, and information system security officers.",
+        "Page": "108"
+    },
+    "senior agency official for privacy": {
+        "Source": "OMB A-130",
+        "Definition": "The senior official, designated by the head of each agency, who has agency-wide responsibility for privacy, including implementation of privacy protections; compliance with Federal laws, regulations, and policies relating to privacy; management of privacy risks at the agency; and a central policy-making role in the agency's development and evaluation of legislative, regulatory, and other policy proposals.",
+        "Page": "108"
+    },
+    "senior accountable official for risk management": {
+        "Source": "OMB M-17-25",
+        "Definition": "The senior official, designated by the head of each agency, who has vision into all areas of the organization and is responsible for alignment of information security management processes with strategic, operational, and budgetary planning processes.",
+        "Page": "109"
+    },
+    "software": {
+        "Source": "CNSSI 4009",
+        "Definition": "Computer programs and associated data that may be dynamically written or modified during execution.",
+        "Page": "109"
+    },
+    "specification": {
+        "Source": "IEEE 610.12",
+        "Definition": "A document that specifies, in a complete, precise, verifiable manner, the requirements, design, behavior, or other characteristics of a system or component and often the procedures for determining whether these provisions have been satisfied. See specification requirement.",
+        "Page": "109"
+    },
+    "specification requirement": {
+        "Source": "",
+        "Definition": "A type of requirement that provides a specification for a specific capability that implements all or part of a control and that may be assessed (i.e., as part of the verification, validation, testing, and evaluation processes).",
+        "Page": "109"
+    },
+    "statement of work requirement": {
+        "Source": "",
+        "Definition": "A type of requirement that represents an action that is performed operationally or during system development.",
+        "Page": "109"
+    },
+    "subsystem": {
+        "Source": "",
+        "Definition": "A major subdivision or element of an information system consisting of information, information technology, and personnel that performs one or more specific functions.",
+        "Page": "109"
+    },
+    "supply chain": {
+        "Source": "OMB A-130",
+        "Definition": "Linked set of resources and processes between multiple tiers of developers that begins with the sourcing of products and services and extends through the design, development, manufacturing, processing, handling, and delivery of products and services to the acquirer.",
+        "Page": "109"
+    },
+    "supply chain risk": {
+        "Source": "OMB A-130",
+        "Definition": "Risks that arise from the loss of confidentiality, integrity, or availability of information or information systems and reflect the potential adverse impacts to organizational operations (including mission, functions, image, or reputation), organizational assets, individuals, other organizations, and the Nation.",
+        "Page": "109"
+    },
+    "supply chain risk management": {
+        "Source": "OMB A-130",
+        "Definition": "The process of identifying, assessing, and mitigating the risks associated with the global and distributed nature of information and communications technology product and service supply chains.",
+        "Page": "109"
+    },
+    "system": {
+        "Source": "ISO 15288",
+        "Definition": "Combination of interacting elements organized to achieve one or more stated purposes. Note 1: There are many types of systems. Examples include: general and special-purpose information systems; command, control, and communication systems; crypto modules; central processing unit and graphics processor boards; industrial/process control systems; flight control systems; weapons, targeting, and fire control systems; medical devices and treatment systems; financial, banking, and merchandising transaction systems; and social networking systems. Note 2: The interacting elements in the definition of system include hardware, software, data, humans, processes, facilities, materials, and naturally occurring physical entities. Note 3: System of systems is included in the definition of system.",
+        "Page": "110"
+    },
+    "system boundary": {
+        "Source": "",
+        "Definition": "See authorization boundary.",
+        "Page": "110"
+    },
+    "system component": {
+        "Source": "SP 800-128",
+        "Definition": "A discrete identifiable information technology asset that represents a building block of a system and may include hardware, software, and firmware.",
+        "Page": "110"
+    },
+    "system element": {
+        "Source": "ISO 15288",
+        "Definition": "Member of a set of elements that constitute a system. Note 1: A system element can be a discrete component, product, service, subsystem, system, infrastructure, or enterprise. Note 2: Each element of the system is implemented to fulfill specified requirements. Note 3: The recursive nature of the term allows the term system to apply equally when referring to a discrete component or to a large, complex, geographically distributed system-of-systems. Note 4: System elements are implemented by: hardware, software, and firmware that perform operations on data/information; physical structures, devices, and components in the environment of operation; and the people, processes, and procedures for operating, sustaining, and supporting the system elements. Note 5: System elements and information resources (as defined at 44 U.S.C. Sec. 3502 and in this document) are interchangeable terms as used in this document.",
+        "Page": "110"
+    },
+    "system development life cycle": {
+        "Source": "",
+        "Definition": "The scope of activities associated with a system, encompassing the system's initiation, development and acquisition, implementation, operation and maintenance, and ultimately its disposal that instigates another system initiation.",
+        "Page": "110"
+    },
+    "system privacy officer": {
+        "Source": "",
+        "Definition": "Individual with assigned responsibility for maintaining the appropriate operational privacy posture for a system or program.",
+        "Page": "110"
+    },
+    "systems privacy engineer": {
+        "Source": "",
+        "Definition": "Individual assigned responsibility for conducting systems privacy engineering activities.",
+        "Page": "110"
+    },
+    "systems privacy engineering": {
+        "Source": "",
+        "Definition": "Process that captures and refines privacy requirements and ensures their integration into information technology component products and information systems through purposeful privacy design or configuration.",
+        "Page": "111"
+    },
+    "systems security engineer": {
+        "Source": "",
+        "Definition": "Individual assigned responsibility for conducting systems security engineering activities.",
+        "Page": "111"
+    },
+    "systems security engineering": {
+        "Source": "",
+        "Definition": "Process that captures and refines security requirements and ensures their integration into information technology component products and information systems through purposeful security design or configuration.",
+        "Page": "111"
+    },
+    "system security officer": {
+        "Source": "",
+        "Definition": "Individual with assigned responsibility for maintaining the appropriate operational security posture for an information system or program.",
+        "Page": "111"
+    },
+    "system security plan": {
+        "Source": "",
+        "Definition": "See information system security plan.",
+        "Page": "111"
+    },
+    "system-related privacy risk": {
+        "Source": "OMB A-130",
+        "Definition": "Risk to an individual or individuals associated with the agency's creation, collection, use, processing, storage, maintenance, dissemination, disclosure, and disposal of their PII. See risk.",
+        "Page": "111"
+    },
+    "system-related security risk": {
+        "Source": "SP 800-30",
+        "Definition": "Risk that arises through the loss of confidentiality, integrity, or availability of information or systems and that considers impacts to the organization (including assets, mission, functions, image, or reputation), individuals, other organizations, and the Nation. See risk.",
+        "Page": "111"
+    },
+    "system-specific control": {
+        "Source": "OMB A-130",
+        "Definition": "A security or privacy control for an information system that is implemented at the system level and is not inherited by any other information system.",
+        "Page": "111"
+    },
+    "tailored control baseline": {
+        "Source": "",
+        "Definition": "A set of controls resulting from the application of tailoring guidance to a control baseline. See tailoring.",
+        "Page": "111"
+    },
+    "tailoring": {
+        "Source": "OMB A-130",
+        "Definition": "The process by which security control baselines are modified by identifying and designating common controls; applying scoping considerations; selecting compensating controls; assigning specific values to agency-defined control parameters; supplementing baselines with additional controls or control enhancements; and providing additional specification information for control implementation. The tailoring process may also be applied to privacy controls.",
+        "Page": "111"
+    },
+    "threat": {
+        "Source": "SP 800-30",
+        "Definition": "Any circumstance or event with the potential to adversely impact organizational operations, organizational assets, individuals, other organizations, or the Nation through a system via unauthorized access, destruction, disclosure, modification of information, and/or denial of service.",
+        "Page": "111"
+    },
+    "threat source": {
+        "Source": "FIPS 200",
+        "Definition": "The intent and method targeted at the intentional exploitation of a vulnerability or a situation and method that may accidentally trigger a vulnerability. See threat agent.",
+        "Page": "111"
+    },
+    "trustworthiness": {
+        "Source": "CNSSI 4009",
+        "Definition": "The attribute of a person or enterprise that provides confidence to others of the qualifications, capabilities, and reliability of that entity to perform specific tasks and fulfill assigned responsibilities.",
+        "Page": "111"
+    },
+    "trustworthiness (system)": {
+        "Source": "",
+        "Definition": "The degree to which an information system (including the information technology components that are used to build the system) can be expected to preserve the confidentiality, integrity, and availability of the information being processed, stored, or transmitted by the system across the full range of threats and individuals' privacy.",
+        "Page": "111"
+    },
+    "trustworthy information system": {
+        "Source": "OMB A-130",
+        "Definition": "An information system that is believed to be capable of operating within defined levels of risk despite the environmental disruptions, human errors, structural failures, and purposeful attacks that are expected to occur in its environment of operation.",
+        "Page": "111"
+    },
+    "system user": {
+        "Source": "",
+        "Definition": "Individual, or (system) process acting on behalf of an individual, authorized to access a system.",
+        "Page": "111"
+    },
+    "vulnerability": {
+        "Source": "CNSSI 4009",
+        "Definition": "Weakness in an information system, system security procedures, internal controls, or implementation that could be exploited or triggered by a threat source. Note: The term weakness is synonymous for deficiency. Weakness may result in security and/or privacy risks.",
+        "Page": "111"
+    },
+    "vulnerability assessment": {
+        "Source": "CNSSI 4009",
+        "Definition": "Systematic examination of an information system or product to determine the adequacy of security measures, identify security deficiencies, provide data from which to predict the effectiveness of proposed security measures, and confirm the adequacy of such measures after implementation.",
+        "Page": "111"
+    }
+}
