@@ -1,0 +1,312 @@
+.app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.app-header {
+  text-align: center;
+  padding: 24px 24px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-header h1 {
+  margin-bottom: 4px;
+}
+
+.tagline {
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+.mode-tabs {
+  display: inline-flex;
+  gap: 4px;
+  margin-bottom: -1px;
+}
+
+.mode-tabs button {
+  font: inherit;
+  padding: 10px 20px;
+  border: 1px solid var(--border);
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.mode-tabs button.active {
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.app-main {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  color: #e5484d;
+}
+
+.empty-state {
+  color: var(--text);
+  padding: 16px 0;
+}
+
+/* Search */
+
+.search-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-bar input,
+.flashcards-controls input {
+  flex: 1;
+  font: inherit;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.search-bar input:focus,
+.flashcards-controls input:focus {
+  outline: 2px solid var(--accent-border);
+  outline-offset: 1px;
+}
+
+.result-count {
+  color: var(--text);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) 1fr;
+  gap: 16px;
+  flex: 1;
+  min-height: 0;
+}
+
+.result-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  max-height: 65vh;
+}
+
+.result-item {
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  padding: 10px 14px;
+  cursor: pointer;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item:hover {
+  background: var(--code-bg);
+}
+
+.result-item.active {
+  background: var(--accent-bg);
+}
+
+.result-term {
+  font-weight: 600;
+  color: var(--text-h);
+  text-transform: capitalize;
+}
+
+.result-snippet {
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.term-detail {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px 24px;
+}
+
+.term-detail h2 {
+  text-transform: capitalize;
+}
+
+.term-definition {
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.term-meta {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.term-meta dt {
+  font-weight: 600;
+}
+
+.term-meta dd {
+  margin: 0;
+}
+
+/* Flashcards */
+
+.flashcards-view {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.flashcards-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 560px;
+}
+
+.flashcards-controls button,
+.flashcard-nav button {
+  font: inherit;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-h);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.flashcards-controls button:hover,
+.flashcard-nav button:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+}
+
+.deck-progress {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.flashcard {
+  width: 100%;
+  max-width: 560px;
+  height: 280px;
+  perspective: 1200px;
+  cursor: pointer;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.flashcard.is-flipped .flashcard-inner {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  backface-visibility: hidden;
+  text-align: center;
+  box-shadow: var(--shadow);
+}
+
+.flashcard-face p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: var(--text-h);
+}
+
+.flashcard-front p {
+  font-size: 28px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+.flashcard-label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.flashcard-source {
+  font-size: 13px;
+  color: var(--text);
+}
+
+.flip-hint {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.flashcard-nav {
+  display: flex;
+  gap: 10px;
+}
+
+@media (max-width: 720px) {
+  .search-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .result-list {
+    max-height: 240px;
+  }
+}

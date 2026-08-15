@@ -1,8 +1,10 @@
 const express = require('express');
+const cors = require('cors');
 const glossaryRouter = require('./routes/glossary');
 
 const app = express();
 
+app.use(cors());
 app.use(express.json());
 
 app.get('/api/health', (req, res) => {
